@@ -1,0 +1,8 @@
+{
+  "name": "dreams-predict",
+  "version": "1.0.0",
+  "main": "dreams_predict.js",
+  "scripts": {
+    "start": "node dreams_predict.js"
+  }
+}
